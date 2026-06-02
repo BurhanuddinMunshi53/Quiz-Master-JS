@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Quiz Master</title>
+        <link rel="stylesheet" href="/style.css" />
+    </head>
+    <body>
+        <div class="setup-container">
+            <h1>🧠 Quiz Master</h1>
+
+            <button id="themeBtn">🌙 Toggle Theme</button>
+
+            <div id="highScore">High Score: 0</div>
+
+            <div class="selectors">
+                <select id="category">
+                    <option value="18">💻 Computers</option>
+                    <option value="17">🔬 Science</option>
+                    <option value="21">⚽ Sports</option>
+                    <option value="23">📜 History</option>
+                </select>
+
+                <select id="difficulty">
+                    <option value="easy">🟢 Easy</option>
+                    <option value="medium">🟡 Medium</option>
+                    <option value="hard">🔴 Hard</option>
+                </select>
+            </div>
+
+            <button id="startQuiz">Start Quiz 🚀</button>
+        </div>
+
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <h1 class="quiz-title">Quiz App</h1>
+
+                <div class="timer">⏱ 30s</div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+
+            <p class="question-number">Question 1 of 10</p>
+
+            <h2 class="question">Loading Question...</h2>
+
+            <div class="options">
+                <div class="option">Option 1</div>
+
+                <div class="option">Option 2</div>
+
+                <div class="option">Option 3</div>
+
+                <div class="option">Option 4</div>
+            </div>
+
+            <div class="footer">
+                <div class="score">Score: 0</div>
+
+                <button class="btn">Next Question →</button>
+            </div>
+        </div>
+
+        <script src="/app.js"></script>
+    </body>
+</html>
